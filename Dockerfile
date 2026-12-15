@@ -1,4 +1,4 @@
-FROM golang:1.27-alpine3.23 as builder
+FROM golang:1.27-alpine3.25 as builder
 
 LABEL org.opencontainers.image.source=https://github.com/hashicorp/consul-replicate
 LABEL org.opencontainers.image.description="Consul cross-DC KV replication daemon"
