@@ -1,4 +1,4 @@
-FROM golang:1.27-alpine3.23 as builder
+FROM golang:1.27-alpine3.25 as builder
 
 LABEL org.opencontainers.image.source=https://github.com/hashicorp/consul-replicate
 LABEL org.opencontainers.image.description="Consul cross-DC KV replication daemon"
@@ -16,7 +16,7 @@ RUN apk --no-cache add git &&\
     cd - &&\
     rm -rf /tmp/consul-replicate
 
-FROM alpine:3.24
+FROM alpine:3.25
 WORKDIR /
 ENV USER=consul-replicate
 ENV UID=10001
